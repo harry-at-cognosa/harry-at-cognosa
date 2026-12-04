@@ -14,6 +14,12 @@ https://github.com/harry-at-cognosa/cognosa-web-app
 
 Cognosa is a FastAPI + LangChain "AI as a Service" platform: multi-tenant, multi-LLM, multi-context, multi-vector-database. It supports OpenAI, Anthropic, Google, Alibaba and open-source models hosted by Ollama, including Meta's Llama. Vector databases supported include ChromaDB, pgvector and Qdrant (Qdrant works best). More information at [files.cognosa.net/cognosa-info](http://files.cognosa.net/cognosa-info/).
 
+#### Demo Movies  
+
+https://files.cognosa.net/lbprods2/  and  https://files.cognosa.net/sigprods/  or 
+
+at my youtube channel:  https://www.youtube.com/@harry-at-cognosa  
+
 ### p51 local automator -- desktop or dedicated Mac mini server for a small office or home
 
 https://github.com/harry-at-cognosa/p51-local-automator
