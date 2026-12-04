@@ -56,6 +56,9 @@ https://github.com/harry-at-cognosa/haldraw
 
 For years I wanted a simple drawing app to replace "Simple Diagrams". With Claude's help I had one in a matter of days (Electron + React + SQLite). An unsigned Electron .dmg for macOS is in `/dist`.
 
+#### Demo Movie
+
+https://www.youtube.com/@harry-at-cognosa
 
 ### Contact
 
