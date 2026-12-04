@@ -58,7 +58,9 @@ For years I wanted a simple drawing app to replace "Simple Diagrams". With Claud
 
 #### Demo Movie
 
-https://www.youtube.com/@harry-at-cognosa
+www.haldraw.com  has demo on this site, or see on 
+
+https://www.youtube.com/@harry-at-cognosa  or link directly to:  https://files.cognosa.net/haldraw/haldraw-demo-v1.mp4
 
 ### Contact
 
